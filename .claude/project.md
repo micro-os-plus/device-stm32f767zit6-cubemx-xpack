@@ -50,11 +50,11 @@ and no `xcdl-package.jsonc`.
   and `xpm run test-selected -C tests` do not apply. The package is
   built and run by the projects that use it: the `nucleo-f767zi-cubemx`
   and `nucleo-f767zi-cubemx-startup` platforms of the µTest++ tests
-  (`micro-test-plus-xpack`, `tests/platforms/`), and the `nucleo-f767zi`
-  platform of the µOS++ RTOS tests (`micro-os-plus-iii-rtos-xpack`,
-  `tests/platforms/`). A change is checked by building one of these
-  configurations with the package linked (`xpm link` in this folder,
-  then `xpm run link-dependencies` in the tests).
+  (`micro-test-plus-xpack`, `tests/platforms/`); the `nucleo-f767zi`
+  platform of the µOS++ RTOS tests (`micro-os-plus-iii-rtos-xpack`)
+  still has its own copy of the code. A change is checked by building
+  one of these configurations with the package linked (`xpm link` in
+  this folder, then `xpm run link-dependencies` in the tests).
 - **Public contract**: the interface used by the applications is made of
   the CMake target names (`micro-os-plus::stm32cubemx-cmsis`,
   `micro-os-plus::stm32cubemx-startup`,

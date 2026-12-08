@@ -21,10 +21,10 @@ skill only; it takes precedence over this file.
 ## Tests
 
 The project has no tests of its own. It is exercised by the
-`nucleo-f767zi-cubemx` and `nucleo-f767zi-cubemx-startup` platforms of
-the µTest++ tests (`micro-test-plus-xpack`, `tests/platforms/`), and by
-the `nucleo-f767zi` platform of the µOS++ RTOS tests
-(`micro-os-plus-iii-rtos-xpack`, `tests/platforms/`).
+`nucleo-f767zi-cubemx` and `nucleo-f767zi-cubemx-startup` platforms of the
+µTest++ tests (`micro-test-plus-xpack`, `tests/platforms/`). The
+`nucleo-f767zi` platform of the µOS++ RTOS tests
+(`micro-os-plus-iii-rtos-xpack`) still has its own copy of the code.
 
 ## Probes
 

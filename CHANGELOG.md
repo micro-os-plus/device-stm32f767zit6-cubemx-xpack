@@ -6,8 +6,22 @@ Please check
 [GitHub](https://github.com/micro-os-plus/device-stm32f767zit6-cubemx-xpack/issues)
 and close existing issues and pull requests.
 
+## 2026-12-08
+
+- 2cc9635 package.json: remove git-pull-helper
+- bb72372 fix the documentation errors
+- 0312d9f main.c: remove the duplicated USER CODE 0 start
+
 ## 2026-12-07
 
+- 654c6e8 README.md: update the status and the build info
+- e4400f6 add the project rules, remove the xcdl files
+- e264b85 xcdl-export.mjs: re-generate top commons
+- 3ec634a package.json: re-generate top commons
+- 428fbc6 document the generated files
+- 1181181 package.json: remove the prettier action
+- ca8481b re-generate top commons
+- fab3aa3 add CHANGELOG.md
 - e0228d9 README-MAINTAINER.md: create the clone folder
 - e861871 CMakeLists.txt: explain the stm32*_it.c exclusion
 - eee0b8e say the hook is defined in the application

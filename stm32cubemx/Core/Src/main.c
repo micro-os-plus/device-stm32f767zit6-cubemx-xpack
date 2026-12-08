@@ -55,9 +55,6 @@ void SystemClock_Config(void);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
-/* Private user code ---------------------------------------------------------*/
-/* USER CODE BEGIN 0 */
-
 // Renamed to cubemx_main() to avoid clashing with the µOS++ specific
 // main(); called explicitly from
 // micro_os_plus_startup_initialise_hardware_hook(), defined in the
